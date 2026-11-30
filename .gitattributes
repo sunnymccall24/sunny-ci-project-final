@@ -1,18 +1,19 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 <!--boilerplate-->
-<!DOCTYPE html> 
-<html lang=”en”> 
-  <head> 
-    <meta charset=”utf-8” /> 
-    <meta 
- 	      name=”viewport” 
-      content=”width=device-width, initial-scales=1.0”/>  
-  <title>freeCodeCamp</title> 
-<link rel=”stylesheet” href=”./style.css” />
- </head>  
- 	<body>   
-    <h1> Computing, Incarceration and Repoductive Health </h1>
-    <p> the body of my work. </p>
-</body> 
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title"> Computing, Media and Digital Literacy </h1>
+      <p> this is where the body has to go yay </p>
+      <p id="currentTime"></p>
+      <img src="https://medialiteracynow.org/wp-content/uploads/2024/01/Umbrella-2-800x640.png"  height = 250 alt="media literacy >
+    
+      <script src="script.js"></script>
+      
+  </body>
 </html>
