@@ -11,6 +11,7 @@ The coding language I used to build the website is HTML. HTML is the common web 
 For any coding project one might take on, it is a good idea to start with a PLAN/ blueprint. Have an idea of what you want to create and how you want it to work. With a plan, it makes figuring out the code later much easier and less confusing. For this website we needed a heading/ title, our names, a writing sample, a bibliography, 3 external links and 2-3 images. From there I took those instructions to build my plan. I built my plan on google docs. I wrote out my writing sample. Put in my image, and made my bibliography. 
 
 After building my plan and going into coding I had to google a lot of syntax, the grammar of html. All html code starts with a boilerplate. The boilerplate can be augmented, but the basic version is this: 
+
       <!DOCTYPE html> 
       <html lang=”en”> 
         <head> 
